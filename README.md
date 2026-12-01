@@ -3,12 +3,7 @@
 </p>
 
 <h1>Active Directory Deployed in the Cloud (Azure)</h1>
-This tutorial outlines the implementation of on-premises Active Directory within Azure Virtual Machines. (Video demonstration not yet published)<br />
-
-
-<h2>Video Demonstration</h2>
-
-- ### [YouTube: How to Deploy Active Directory within Azure Compute](https://www.youtube.com)
+This tutorial outlines the implementation of on-premises Active Directory within Azure Virtual Machines. 
 
 <h2>Environments and Technologies Used</h2>
 
